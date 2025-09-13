@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=67", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "order-comparator"
+version = "0.1.0"
+description = "Compare order data across BigQuery-backed legacy and new systems"
+authors = [
+  { name = "Your Name" }
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "google-cloud-bigquery>=3.25.0",
+  "pyyaml>=6.0.1",
+  "rich>=13.7.1",
+  "deepdiff>=7.0.1"
+]
+
+[project.scripts]
+order-compare = "order_comparator.cli:main"
